@@ -300,7 +300,7 @@ function flash(msg, dur) { S.flash = msg; S.flashT = dur || 2.2; }
 
 function startRun() {
   S.daylight = DAYLIGHT_MAX;   // start at full daylight (morning sky)
-  S.pee = 30; S.poop = 0; S.karen = 0;   // pee ticks during HIGHWAY too, so start lower
+  S.pee = 15; S.poop = 0; S.karen = 0;   // start low; pee ticks during HIGHWAY so build-up is part of the run
   S.piles = []; S.dogs = [];
   S.copTimer = 0; S.result = null;
   S.risky = false;                     // reset: was sticky across games before
